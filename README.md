@@ -3,8 +3,7 @@ The Effect of Euro Volatility on Cross-Border FinTech Payment
     MSc Financial Technology - Applied Research Project
 
     Author: Mohammad Raziq Mohammad Arshad Shaikh  
-    Institute: Dublin Business School
-    Supervisor: Dr. P.J Paul  
+    Institute: Dublin Business School  
     Date: September 2026
 
 
@@ -15,14 +14,14 @@ Description
 
 Files
 
-    •	`ecb_data.ipynb` - downloads ECB validation data.
-    •	`data_filtration.ipynb` - filters EUR pairs.
-    •	‘data_preparation.ipynb’ - cleans data and generate `cleaned_data_for_python.csv’
-    •	`time_series_analysis.ipynb` - seasonal and day-of-week analysis.
-    •	`multiple_regression_analysis.ipynb` - regression analysis.
-    •	`cleaned_data_for_python.csv` - cleaned dataset used by the analysis notebooks.
-    •	‘Platform Fees’ – have platform fees info in PDF format.
-    •	`report.pdf` - final report.
+    •	'ecb_data.ipynb' - downloads ECB validation data.
+    •	'data_filtration.ipynb' - filters EUR pairs.
+    •	'data_preparation.ipynb' - cleans data and generate 'cleaned_data_for_python.csv'
+    •	'time_series_analysis.ipynb' - seasonal and day-of-week analysis.
+    •	'multiple_regression_analysis.ipynb' - regression analysis.
+    •	'cleaned_data_for_python.csv' - cleaned dataset used by the analysis notebooks.
+    •	'Platform Fees' – have platform fees info in PDF format.
+    •	'report.pdf' - final report.
     •	Other CSV, XLSX, TXT, and PDF files are outputs.
 
 
@@ -30,7 +29,7 @@ How to Run
 
     1. Clone GitHub repository
     2. Install Python.
-    3. Install packages: ‘pip install -r requirements.txt’
+    3. Install packages: 'pip install -r requirements.txt'
     4. Open the notebooks in VS Code.
     5. Run the notebooks in this order:
             •	ecb_data.ipynb
@@ -111,8 +110,4 @@ Structure
 Note
 
     Please open all PDF files on your desktop, it will not work on VS code.
-    For more information please check ‘report.pdf’
-
-
-   
-
+    For more information please check 'report.pdf'
